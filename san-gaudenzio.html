@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="San Gaudenzio e Cervesina attraverso i secoli. Il borgo, la pieve, il castello e il paesaggio della Staffora.">
+<title>San Gaudenzio · Atlante di Cervesina</title>
+<link rel="stylesheet" href="san-gaudenzio.css">
+<script src="san-gaudenzio.js" defer></script>
+</head>
+<body>
+<header class="masthead">
+  <a class="back" data-square href="index.html"><span aria-hidden="true">←</span> <span lang="it">Atlante di Cervesina</span><span lang="en">Cervesina Atlas</span></a>
+  <nav class="language" aria-label="Lingua / Language">
+    <a href="?lang=it" data-language="it" lang="it" hreflang="it" aria-label="Italiano" aria-current="true">IT</a>
+    <a href="?lang=en" data-language="en" lang="en" hreflang="en" aria-label="English">EN</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="page-title">
+    <div class="intro">
+      <p class="label">Oltrepò Pavese</p>
+      <h1 id="page-title">San Gaudenzio</h1>
+      <p class="subtitle"><span lang="it">Il borgo, la pieve e il castello</span><span lang="en">The hamlet, the parish and the castle</span></p>
+      <p lang="it">Oggi è una frazione di Cervesina. Per secoli, Sant’Ambrogio di Cervesina dipese dalla pieve di San Gaudenzio. I due borghi sorgono ai lati della Staffora, in una pianura dove le terre da coltivare e i traghetti sul Po contavano quanto le torri.</p>
+      <p lang="en">Today San Gaudenzio is part of Cervesina. For centuries, Cervesina’s church belonged to the parish district of San Gaudenzio. The Staffora runs between the two villages, whose history is tied to farmland, ferries and families.</p>
+      <a class="start" href="#cronologia"><span lang="it">Esplora la cronologia</span><span lang="en">Explore the timeline</span> <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="plate">
+      <div class="plate-image"><img src="assets/castello-san-gaudenzio.webp" width="1536" height="1024" alt="" fetchpriority="high"></div>
+      <figcaption>
+        <span><span lang="it">Castello di San Gaudenzio</span><span lang="en">San Gaudenzio Castle</span></span>
+        <span lang="it">Illustrazione interpretativa</span><span lang="en">Artist’s impression</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <div class="reader">
+    <aside class="guide" aria-labelledby="map-title">
+      <h2 id="map-title"><span lang="it">Tra la piazza e il castello</span><span lang="en">From square to castle</span></h2>
+      <figure class="map">
+        <div class="map-body">
+          <canvas id="map-drawing" width="680" height="480" aria-hidden="true"></canvas>
+          <span class="north" aria-hidden="true">N<br>↑</span>
+          <a data-square class="map-point square" href="index.html">Cervesina</a>
+          <a class="map-point river" href="#paesaggio">Staffora</a>
+          <a class="map-point castle" href="#pieve">San Gaudenzio</a>
+        </div>
+        <figcaption><span lang="it">Mappa schematica, fuori scala</span><span lang="en">Schematic map, not to scale</span></figcaption>
+      </figure>
+      <nav class="contents" aria-labelledby="timeline-title">
+        <a href="#paesaggio"><span lang="it">Prima del castello</span><span lang="en">Before the castle</span></a>
+        <a href="#pieve"><span lang="it">La pieve e il maniero</span><span lang="en">Parish and stronghold</span></a>
+        <a href="#taverna"><span lang="it">La dimora dei Taverna</span><span lang="en">The Taverna residence</span></a>
+        <a href="#comune"><span lang="it">Cervesina con San Gaudenzio</span><span lang="en">Cervesina with San Gaudenzio</span></a>
+        <a href="#novecento"><span lang="it">Il borgo nel Novecento e oggi</span><span lang="en">The hamlet since 1900</span></a>
+      </nav>
+    </aside>
+
+    <section class="chronicle" id="cronologia" aria-labelledby="timeline-title">
+      <h2 id="timeline-title"><span lang="it">Cronologia</span><span lang="en">Timeline</span></h2>
+      <article id="paesaggio">
+        <p class="label"><span lang="it">Dalla preistoria all’alto Medioevo</span><span lang="en">Prehistory to the early Middle Ages</span></p>
+        <h3><span lang="it">Prima del castello</span><span lang="en">Before the castle</span></h3>
+        <p lang="it">Il Po e la Staffora hanno modellato questa pianura con le piene e il deposito di sedimenti. Nell’Oltrepò, la capanna neolitica di Cecima e i reperti delle età dei metalli raccontano una terra abitata da millenni. A Oriolo, poco più a sud, sono segnalate sepolture d’età romana. Sul terreno dove oggi sorge il castello, le fonti pubbliche consultate lasciano aperta la questione di eventuali insediamenti anteriori al Medioevo.</p>
+        <p lang="en">Floods and sediments from the Po and Staffora shaped this plain. In the wider Oltrepò region, the Neolithic hut at Cecima and finds from the Metal Ages show that people have lived here for millennia. Roman burials are recorded at Oriolo, just to the south. The public records consulted leave open whether the castle site itself was occupied before the Middle Ages.</p>
+        <details><summary><span lang="it">Fonti</span><span lang="en">Sources</span></summary><ul>
+          <li><a href="https://www.lombardiabeniculturali.it/reperti-archeologici/collezioni/187/"><span lang="it">Collezioni archeologiche dell’Oltrepò Pavese</span><span lang="en">Archaeological collections of Oltrepò Pavese</span></a></li>
+          <li><a href="https://gna.cultura.gov.it/mappa.html?sezione=ricerca"><span lang="it">Geoportale dell’archeologia · Oriolo (RPT_20053)</span><span lang="en">Archaeology geoportal · Oriolo (RPT_20053)</span></a></li>
+        </ul></details>
+      </article>
+      <article id="pieve">
+        <p class="label"><span lang="it">XII–XVI secolo</span><span lang="en">12th–16th centuries</span></p>
+        <h3><span lang="it">La pieve e il maniero</span><span lang="en">Parish and stronghold</span></h3>
+        <p lang="it">Nel 1157 una bolla di Adriano IV conferma Cervesina come corte del vescovo di Tortona. Lo storico Geo Pistarino legge nella stessa bolla una menzione di San Gaudenzio fra i luoghi fortificati. L’ubicazione e il rapporto con il castello attuale restano da accertare. Il catalogo regionale ipotizza una fondazione viscontea a metà del Trecento, mentre il Comune descrive il complesso come quattrocentesco.</p>
+        <p lang="en">In 1157 a bull issued by Adrian IV confirmed Cervesina as an estate of the bishop of Tortona. Historian Geo Pistarino reads the same bull as naming San Gaudenzio among fortified places. Its precise location and relationship to the surviving castle are uncertain. The regional catalogue suggests a possible Visconti foundation in the mid-14th century, while the municipality describes the complex as 15th-century.</p>
+        <p lang="it">La pieve di San Gaudenzio è attestata nel 1262. Nel 1523 da questa chiesa matrice dipendeva Sant’Ambrogio di Cervesina, insieme alle chiese di Corana, Giarola e Ranazzolo. Sant’Ambrogio divenne parrocchia nel 1581. Dal 1595 San Gaudenzio compare a sua volta come parrocchia nella pieve di Voghera.</p>
+        <p lang="en">San Gaudenzio’s parish district is recorded in 1262. In 1523 its mother church oversaw St Ambrose’s in Cervesina and the churches of Corana, Giarola and Ranazzolo. St Ambrose’s became a parish in 1581. By 1595 San Gaudenzio itself was recorded as a parish within the district of Voghera.</p>
+        <details><summary><span lang="it">Fonti</span><span lang="en">Sources</span></summary><ul>
+          <li><a href="https://www.lombardiabeniculturali.it/istituzioni/schede/9100155/"><span lang="it">Pieve di San Gaudenzio</span><span lang="en">San Gaudenzio parish district</span></a></li>
+          <li><a href="https://www.lombardiabeniculturali.it/istituzioni/schede/9100047/"><span lang="it">Parrocchia di Sant’Ambrogio</span><span lang="en">St Ambrose’s parish</span></a></li>
+          <li><a href="https://www.storiapatriagenova.it/Docs/Biblioteca_Digitale/SB/e300cb2a644840b96fe2678a5db960e7/Estratti/2b6ae8f15a45b7ef7bc2e1a9ca482141.pdf#page=12"><span lang="it">Geo Pistarino · La bolla del 1157</span><span lang="en">Geo Pistarino · The bull of 1157</span></a></li>
+          <li><a href="https://www.lombardiabeniculturali.it/architetture/schede/1A050-00147/"><span lang="it">Scheda architettonica del castello</span><span lang="en">Castle architecture catalogue</span></a></li>
+          <li><a href="https://www.comune.cervesina.pv.it/it/vivere/747839"><span lang="it">Comune di Cervesina · Il castello</span><span lang="en">Municipality of Cervesina · The castle</span></a></li>
+        </ul></details>
+      </article>
+      <article id="taverna">
+        <p class="label"><span lang="it">XVI–XVII secolo</span><span lang="en">16th–17th centuries</span></p>
+        <h3><span lang="it">La dimora dei Taverna</span><span lang="en">The Taverna residence</span></h3>
+        <p lang="it">Nel 1564 gli abitanti di Rampina dichiararono che filavano il lino per la casa di Cesare Taverna per consuetudine, contestando che fosse un obbligo. Nello stesso anno è documentato il traghetto di Zavaglione, legato ai Taverna, presso l’antica foce della Staffora. Il lavoro delle famiglie e l’attraversamento del Po legavano la dimora alle campagne e alle rive.</p>
+        <p lang="en">In 1564 the people of Rampina said their households spun flax for Cesare Taverna out of custom and disputed that they were obliged to do so. The same year also records the Taverna family’s Zavaglione ferry near the former mouth of the Staffora. Household labour and the Po crossing both tied the residence to the surrounding countryside.</p>
+        <p lang="it">Nel 1589 Ludovico Taverna ricevette beni a Cervesina e San Gaudenzio provenienti dalla madre Antonia Beccaria. Nel Seicento il maniero fu ampiamente rimaneggiato come residenza. L’impianto a quattro torri e cortile interno conserva il carattere dell’architettura fortificata.</p>
+        <p lang="en">In 1589 Ludovico Taverna received properties in Cervesina and San Gaudenzio from the estate of his mother, Antonia Beccaria. The stronghold was extensively remodelled as a residence in the 17th century. Its four corner towers and inner courtyard still reflect its fortified layout.</p>
+        <details><summary><span lang="it">Fonti</span><span lang="en">Sources</span></summary><ul>
+          <li><a href="https://archiviodistatomilano.cultura.gov.it/fileadmin/risorse/Patrimonio_archivistico/Fondi_e_Inventari/T/Taverna-AD_45.pdf#page=101"><span lang="it">Archivio di Stato di Milano · Fondo Taverna</span><span lang="en">Milan State Archive · Taverna papers</span></a></li>
+          <li><a href="https://www.unionemicropolis.pv.it/it/page/storia-di-cervesina"><span lang="it">Pier Bartolomeo Pedrazzi · I porti sul Po</span><span lang="en">Pier Bartolomeo Pedrazzi · Po ferry crossings</span></a></li>
+          <li><a href="https://www.lombardiabeniculturali.it/architetture/schede/1A050-00147/"><span lang="it">Scheda architettonica del castello</span><span lang="en">Castle architecture catalogue</span></a></li>
+        </ul></details>
+      </article>
+      <article id="comune">
+        <p class="label"><span lang="it">XVIII–XIX secolo</span><span lang="en">18th–19th centuries</span></p>
+        <h3><span lang="it">Cervesina con San Gaudenzio</span><span lang="en">Cervesina with San Gaudenzio</span></h3>
+        <p lang="it">Un privilegio del 1720 documenta un feudo che comprendeva Cervesina, Rampina e San Gaudenzio. Il riparto del 1775 li registra insieme sotto Cervesina. Nel 1801, durante l’età napoleonica, sono documentati gli amministratori della municipalità congiunta.</p>
+        <p lang="en">A charter of 1720 records a fief that included Cervesina, Rampina and San Gaudenzio. The administrative division of 1775 lists all three together under Cervesina. In 1801, during the Napoleonic period, officials were appointed for the joint municipality.</p>
+        <p lang="it">Il Po continuava a cambiare il territorio. Pedrazzi colloca nel 1825, con il Taglio Mandelli, la scomparsa definitiva di Rampina. La scheda diocesana riferisce che la parrocchia era già stata sommersa verso metà Settecento. Negli anni Trenta dell’Ottocento Casalis descrive un solo comune, due parrocchie, un porto sul Po e un ponte di legno sulla Staffora.</p>
+        <p lang="en">The Po was still reshaping the area. Pedrazzi dates Rampina’s final disappearance to the Mandelli river diversion in 1825. The diocesan record says the parish had already been submerged around the mid-18th century. In the 1830s Casalis describes one municipality, two parishes, a ferry on the Po and a wooden bridge over the Staffora.</p>
+        <details><summary><span lang="it">Fonti</span><span lang="en">Sources</span></summary><ul>
+          <li><a href="https://www.lombardiabeniculturali.it/istituzioni/schede/9001211/"><span lang="it">Riparti amministrativi del Settecento</span><span lang="en">18th-century administrative divisions</span></a></li>
+          <li><a href="https://www.lombardiabeniculturali.it/istituzioni/schede/9001212/"><span lang="it">Municipalità napoleonica</span><span lang="en">Napoleonic municipality</span></a></li>
+          <li><a href="https://www.lombardiabeniculturali.it/istituzioni/schede/9100048/"><span lang="it">Parrocchia storica di San Gaudenzio</span><span lang="en">Historic parish of San Gaudenzio</span></a></li>
+          <li><a href="https://www.unionemicropolis.pv.it/it/page/storia-di-cervesina"><span lang="it">Pedrazzi · Il Po e Rampina</span><span lang="en">Pedrazzi · The Po and Rampina</span></a></li>
+          <li><a href="https://archive.org/details/dizionariogeogra04casa/page/n464/mode/2up"><span lang="it">Goffredo Casalis · Voce Cervesina</span><span lang="en">Goffredo Casalis · Cervesina entry</span></a></li>
+        </ul></details>
+      </article>
+      <article id="novecento">
+        <p class="label"><span lang="it">Dal Novecento a oggi</span><span lang="en">From 1900 to the present</span></p>
+        <h3><span lang="it">Una residenza, un luogo di memoria</span><span lang="en">A residence and a place of remembrance</span></h3>
+        <p lang="it">Nel castello si conservano ambienti neorinascimentali, tra cui una stanza con una volta dipinta di gusto leonardesco, datata agli anni Venti. Nel 1941 il complesso fu tutelato. Le vedute attribuite a Guglielmo Chiolini mostrano l’esterno e il cortile con il pozzo negli anni Cinquanta.</p>
+        <p lang="en">The castle preserves Renaissance Revival interiors, including a room with a painted vault in a Leonardesque style dated to the 1920s. The complex was listed for protection in 1941. Photographs attributed to Guglielmo Chiolini show its exterior and the courtyard well in the 1950s.</p>
+        <p lang="it">Il piazzale della frazione ricorda la brigata partigiana Po-Argo. Il castello ospita oggi un albergo e un ristorante. Le due parrocchie, Sant’Ambrogio e San Gaudenzio, appartengono dal 2023 al vicariato di Casteggio.</p>
+        <p lang="en">The hamlet’s square commemorates the Po-Argo partisan brigade. The castle now houses a hotel and restaurant. Since 2023 the two parishes, St Ambrose and San Gaudenzio, have belonged to the vicariate of Casteggio.</p>
+        <details><summary><span lang="it">Fonti e fotografie</span><span lang="en">Sources and photographs</span></summary><ul>
+          <li><a href="https://www.milanocastello.it/documents/461595483/478024923/RASSEGNA%2B2018-2019.pdf/36eea01a-973a-d966-b18b-b896bb05c1bb?t=1729245110341#page=140"><span lang="it">Luca Tosi · La decorazione degli interni</span><span lang="en">Luca Tosi · The interiors</span></a></li>
+          <li><a href="https://www.lombardiabeniculturali.it/fotografie/schede/IMM-F0150-0001606/"><span lang="it">Fondo Chiolini · Castello sotto la neve</span><span lang="en">Chiolini collection · Castle in the snow</span></a></li>
+          <li><a href="https://www.lombardiabeniculturali.it/fotografie/schede/IMM-F0150-0001612/"><span lang="it">Fondo Chiolini · Cortile e pozzo</span><span lang="en">Chiolini collection · Courtyard and well</span></a></li>
+          <li><a href="https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/1992/allegati/nta_cervesina_luglio_2004.pdf#page=22"><span lang="it">Piano regolatore · Tutela del castello</span><span lang="en">Municipal plan · Protection of the castle</span></a></li>
+          <li><a href="https://lombardia.anpi.it/voghera/cdrop/ppv/pdf/m/morettinatale.pdf#page=1"><span lang="it">ANPI · La brigata Po-Argo e Natale Moretti</span><span lang="en">ANPI · The Po-Argo brigade and Natale Moretti</span></a></li>
+          <li><a href="https://diocesitortona.it/news.php?id_enti=1&id_news=4264"><span lang="it">Diocesi di Tortona · Decreto del 2023</span><span lang="en">Diocese of Tortona · 2023 decree</span></a></li>
+        </ul></details>
+      </article>
+    </section>
+  </div>
+</main>
+<footer><a class="back" data-square href="index.html"><span aria-hidden="true">←</span> <span lang="it">Torna ai panorami di Cervesina</span><span lang="en">Back to the Cervesina panoramas</span></a></footer>
+</body>
+</html>

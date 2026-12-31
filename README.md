@@ -10,6 +10,16 @@ Il sito è statico, senza dipendenze né compilazione. Avvia un server HTTP nell
 
 - `index.html`: visualizzatore panoramico, navigazione temporale e schede con le fonti.
 - `panorami/`: immagini equirettangolari delle 19 epoche.
+- [San Gaudenzio](san-gaudenzio.html) è la seconda tappa dell’atlante, con cronologia bilingue, mappa schematica e fonti. I riferimenti estesi sono nel [dossier di ricerca](ricerca-san-gaudenzio.md).
+
+<details>
+<summary>Illustrazione del castello e prompt</summary>
+
+La [veduta del castello](assets/castello-san-gaudenzio.webp) è un’interpretazione creata con lo strumento ImageGen integrato. La scheda [Lombardia Beni Culturali](https://www.lombardiabeniculturali.it/architetture/schede/1A050-00147/) serve da riferimento descrittivo.
+
+> Create a single landscape 3:2 original editorial illustration for a historical atlas of Cervesina, Italy, inspired by a nineteenth-century scientific copperplate and field journal. The sole subject is the real Castello di San Gaudenzio near Cervesina in the flat Oltrepò Pavese, shown from ground level just slightly oblique: compact low rectangular Lombard brick manor, two squat projecting square corner towers visible with shallow hipped tiled roofs, a long connecting range with a tiled sloping roof and sparse pointed Gothic windows, small lower rural annex barely visible, no exaggerated medieval turrets, no mountains, no moat filled with water. Much of the brick texture expressed through delicate cross-hatching and stipple. Old broadleaf trees frame the outer edges, a few wild grasses and a soft gravel approach give sense of scale, airy pale sky with sparse engraved cloud lines. Detailed crisp dark forest-green ink #263D30, warm pale parchment #E8E2D2 as the only other hue, tone through hatching. Architectural scale plausible, not fantasy. Composition like a plate in an explorer's notebook with a generous unprinted breathing margin, castle horizontally central, fills most of frame. No borders, no letters, no text, no numbers, no labels, no watermark. This is a new illustrative interpretation, not a document.
+
+</details>
 
 Le immagini sono ricostruzioni artistiche generate: non sono fotografie storiche né rilievi metrici. Le scene anteriori al 1157 rappresentano ipotesi ambientali, non insediamenti accertati. Le fonti documentali e le ipotesi sono distinte nelle schede del sito.
 
