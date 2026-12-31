@@ -59,8 +59,20 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
 #memory-invite[hidden]{display:none!important}
 #memory-invite{
  width:100%;max-width:820px;margin:6px auto 0;padding:clamp(18px,3vw,30px);
- border:3px double var(--rule);background:var(--cream);text-align:center;
+ position:relative;isolation:isolate;
+ border:3px double #798671;text-align:center;
+ background:radial-gradient(ellipse at 50% 30%,#faf5e8 0,#f0e9d8 68%,#ddd8c2 100%);
 }
+#memory-invite::before,#memory-invite::after{
+ content:"❧";position:absolute;top:7px;left:11px;color:#798671;font:25px/1 var(--serif);pointer-events:none;
+}
+#memory-invite::after{left:auto;right:11px;transform:scaleX(-1)}
+.memory-ornament{display:flex;align-items:center;justify-content:center;gap:12px;max-width:220px;margin:0 auto 12px;color:#64765b}
+.memory-ornament::before,.memory-ornament::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,#899485)}
+.memory-ornament::after{transform:scaleX(-1)}
+.memory-ornament span{font:29px/1 var(--serif)}
+.memory-ornament-bottom{margin:12px auto 0;max-width:110px}
+.memory-ornament-bottom span{font-size:17px}
 #memory-invite h2{font:400 clamp(25px,3.8vw,36px)/1.12 var(--serif);margin:0 0 12px;letter-spacing:-.025em;text-wrap:balance}
 #memory-invite p{max-width:660px;margin:0 auto 10px;font:16px/1.5 var(--serif)}
 #memory-invite .memory-mail{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 20px;margin-top:5px;border:1px solid #79412c;background:#8c4c32;color:#fff4e0;font-weight:bold;text-decoration:none}
@@ -172,12 +184,14 @@ body.full-open{overflow:hidden}
   </div>
  </section>
  <section id="memory-invite" aria-labelledby="memory-title" hidden>
+  <div class="memory-ornament" aria-hidden="true"><span>❦</span></div>
   <h2 id="memory-title" data-text="memoryTitle">Aiutaci a ritrovare il passato</h2>
   <p data-text="memoryIntro">La storia di Cervesina vive anche nei cassetti, negli album di famiglia e nei ricordi di chi l’ha abitata.</p>
   <p data-text="memoryAsk">Se possiedi fotografie, scansioni, cartoline, lettere o documenti storici di questi anni, puoi contribuire alla costruzione di questo atlante e aiutare a preservare la memoria del nostro paese.</p>
   <a id="memory-mail" class="memory-mail" href="mailto:memoriacervesina@gmail.com" data-text="memoryAction">Contribuisci all’archivio</a>
   <p class="memory-address">memoriacervesina@gmail.com</p>
   <p class="memory-note" data-text="memoryNote">Se puoi, indica la data, il luogo e la provenienza del materiale. Concorderemo l’eventuale pubblicazione.</p>
+  <div class="memory-ornament memory-ornament-bottom" aria-hidden="true"><span>✧</span></div>
  </section>
  <article id="info" aria-labelledby="infoTitle">
   <div class="chapter-date"><span data-text="history">Storia</span><span aria-hidden="true">/</span><strong id="infoDate" aria-live="polite"></strong></div>
