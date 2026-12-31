@@ -93,33 +93,36 @@ figcaption { color: var(--muted); padding: 8px 4px 2px; font-size: .68rem; }
   text-transform: uppercase;
   margin: 0 0 13px;
 }
-.map { padding: 5px; border: 1px solid var(--rule); }
+ .map { padding: 5px; border: 1px solid var(--rule); background: #e4dcc7; }
 .map-body {
   position: relative;
   isolation: isolate;
-  aspect-ratio: 17 / 12;
-  background: var(--cream);
-  border: 1px solid var(--rule);
+  aspect-ratio: 680 / 770;
+  background: #eadfc3;
+  border: 1px solid #9a8b68;
+  overflow: hidden;
 }
 .map canvas { position: absolute; width: 100%; height: 100%; inset: 0; z-index: -1; }
-.north { position: absolute; top: 5%; right: 6%; text-align: center; }
 .map-point {
   position: absolute;
-  display: flex;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 35px;
-  padding: .23em .54em;
-  border: 1px solid var(--ink);
-  background: var(--cream);
-  font: 600 clamp(.67rem, 1.2vw, .78rem)/1.1 var(--mono);
+  min-height: 34px;
+  padding: .18em .45em;
+  color: #2e3c2d;
+  background: radial-gradient(ellipse, #f1e7cc 38%, #f1e7cced 62%, #f1e7cc00 76%);
+  font: bold clamp(.8rem, 1.25vw, 1.06rem)/1.1 var(--serif);
   text-decoration: none;
   white-space: nowrap;
+  text-shadow: 0 1px #f4ecd6;
+  transition: color .18s ease, text-decoration-color .18s ease;
 }
-.map-point:hover { color: var(--cream); background: var(--ink); }
-.square { left: 60%; top: 27%; }
-.river { left: 15%; top: 43%; }
-.castle { left: 21%; top: 70%; }
+.map-point:hover, .map-point:focus-visible { color: #674528; text-decoration: underline; }
+.square { left: 77%; top: 25.2%; }
+.river { left: 73%; top: 53.3%; font-style: italic; color: #47665b; transform: translate(-50%, -50%) rotate(-12deg); }
+.castle { left: 41%; top: 83.3%; }
 .contents { margin-top: 12px; border-top: 1px solid var(--rule); }
 .contents a {
   display: flex;
@@ -166,6 +169,6 @@ footer { border-top: 3px double var(--ink); padding-block: 8px 17px; }
   .reader { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-top: 26px; }
   .guide { max-width: 450px; width: 100%; }
   .chronicle { border-left: 0; padding-left: 0; }
-  .map-point { font-size: .7rem; }
+  .map-point { font-size: clamp(.85rem, 3.2vw, 1.05rem); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
